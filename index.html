@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Shaza Mohamed Mostafa Mahmoud Ahmed, featuring her Cisco Networking Academy cybersecurity certificate.">
+  <title>Shaza Ahmed | Cybersecurity Portfolio</title>
+  <style>
+    :root{--navy:#101c3a;--blue:#2463eb;--pale:#eef4ff;--ink:#18233b;--muted:#65718a;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;background:#f7f9fd;color:var(--ink);line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+    header{position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid #e7ebf3;z-index:5}
+    nav{height:72px;display:flex;align-items:center;justify-content:space-between}
+    .brand{font-weight:850;letter-spacing:.04em;color:var(--navy)}.brand span{color:var(--blue)}
+    .navlinks{display:flex;gap:26px;font-size:.92rem;color:#46536c}.navlinks a:hover{color:var(--blue)}
+    .hero{padding:78px 0 72px;background:radial-gradient(circle at 82% 20%,#dce8ff 0,transparent 32%),linear-gradient(135deg,#f7f9fd,#edf3ff)}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:56px}
+    .eyebrow{display:inline-block;background:#e2ebff;color:#1e55c7;padding:7px 13px;border-radius:30px;font-size:.8rem;font-weight:750;letter-spacing:.08em;text-transform:uppercase}
+    h1{font-size:clamp(2.4rem,5vw,4.5rem);line-height:1.08;letter-spacing:-.045em;color:var(--navy);margin:20px 0}
+    h1 span{color:var(--blue)}.lead{font-size:1.1rem;color:var(--muted);max-width:590px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}
+    .btn{padding:12px 19px;border-radius:12px;font-weight:700;display:inline-flex;align-items:center;justify-content:center}
+    .primary{background:var(--blue);color:white;box-shadow:0 8px 20px #2463eb30}.secondary{border:1px solid #ccd6e8;background:white;color:var(--navy)}
+    .portrait-frame{width:min(340px,100%);aspect-ratio:4/5;margin:auto;padding:10px;background:white;border-radius:28px;box-shadow:0 25px 65px #182d5920;transform:rotate(2deg)}
+    .portrait-frame img{width:100%;height:100%;object-fit:cover;border-radius:20px;display:block}
+    section{padding:76px 0}.section-head{margin-bottom:28px}.kicker{color:var(--blue);font-size:.78rem;text-transform:uppercase;font-weight:800;letter-spacing:.13em}
+    h2{font-size:clamp(1.8rem,3vw,2.5rem);color:var(--navy);margin:7px 0 10px;letter-spacing:-.03em}
+    .section-intro{color:var(--muted);max-width:680px;margin:0}
+    .about-card,.cert-card,.contact-card{background:white;border:1px solid #e8edf6;border-radius:22px;padding:30px;box-shadow:0 12px 35px #1b31500a}
+    .about-card p{margin:0;color:#536079;font-size:1.04rem}
+    .focus-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+    .focus{padding:20px;border-radius:17px;background:var(--pale);border:1px solid #e0eaff}
+    .focus b{display:block;color:var(--navy);margin-bottom:5px}.focus small{color:var(--muted)}
+    .certificate{background:linear-gradient(135deg,#101c3a,#1b3670);color:white}
+    .certificate h2,.certificate .section-intro{color:white}.certificate .kicker{color:#a9c5ff}
+    .cert-card{color:var(--ink);display:grid;grid-template-columns:.75fr 1.25fr;gap:28px;align-items:center}
+    .cert-card img{width:100%;border-radius:10px;border:1px solid #e4e8ef}
+    .cert-label{font-size:.78rem;text-transform:uppercase;letter-spacing:.1em;color:var(--blue);font-weight:800}
+    .cert-card h3{font-size:1.45rem;line-height:1.25;color:var(--navy);margin:8px 0}
+    .cert-card p{color:var(--muted);margin:6px 0}
+    .contact-card{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+    .email{color:var(--blue);font-weight:750;overflow-wrap:anywhere}
+    footer{padding:25px 0;text-align:center;color:#7a8498;border-top:1px solid #e8edf6;font-size:.9rem}
+    @media(max-width:760px){.navlinks{gap:13px;font-size:.82rem}.hero{padding:55px 0}.hero-grid{grid-template-columns:1fr;gap:34px}.portrait-frame{width:min(270px,80%)}section{padding:56px 0}.focus-grid{grid-template-columns:1fr}.cert-card{grid-template-columns:1fr}.cert-card img{max-width:100%}}
+    @media(max-width:430px){.navlinks a:nth-child(2){display:none}.brand{font-size:.9rem}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav aria-label="Main navigation">
+      <a class="brand" href="#home">SHAZA<span>.</span></a>
+      <div class="navlinks">
+        <a href="#about">About</a><a href="#certificate">Certificate</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Cybersecurity Portfolio</span>
+        <h1>Shaza Mohamed<br><span>Ahmed</span></h1>
+        <p class="lead">A motivated learner building a foundation in cybersecurity and exploring the skills needed to help make the digital world safer.</p>
+        <div class="actions">
+          <a class="btn primary" href="#certificate">View Certificate</a>
+          <a class="btn secondary" href="#contact">Get in Touch</a>
+        </div>
+      </div>
+      <div class="portrait-frame">
+        <img src="assets/shaza-portrait.jpeg" alt="Portrait of Shaza Mohamed Mostafa Mahmoud Ahmed">
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">A little introduction</span>
+        <h2>About Me</h2>
+        <p class="section-intro">An introduction to my learning journey in the field of cybersecurity.</p>
+      </div>
+      <div class="about-card">
+        <p>My name is Shaza Mohamed Mostafa Mahmoud Ahmed, and I am a Computer Science student at the Faculty of Computers & Information Technology, Innovation University. I am interested in cybersecurity and continuously developing my understanding of digital security. Completing the Junior Cybersecurity Analyst Career Path Exam through Cisco Networking Academy is an important milestone in my learning journey.</p>
+      </div>
+      <div class="focus-grid">
+        <div class="focus"><b>Education</b><small>Computer Science Department · Faculty of Computers & Information Technology · Innovation University</small></div>
+        <div class="focus"><b>Cybersecurity</b><small>Learning about the protection of digital systems and information.</small></div>
+        <div class="focus"><b>Continuous Learning</b><small>Building knowledge through structured learning and assessment.</small></div>
+        <div class="focus"><b>Career Development</b><small>Working toward future opportunities in the cybersecurity field.</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="certificate" id="certificate">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Achievement</span>
+        <h2>Certificate</h2>
+        <p class="section-intro">A completed learning milestone from Cisco Networking Academy.</p>
+      </div>
+      <div class="cert-card">
+        <img src="assets/cisco-certificate.jpeg" alt="Cisco Networking Academy certificate awarded to Shaza">
+        <div>
+          <span class="cert-label">Cisco Networking Academy</span>
+          <h3>Junior Cybersecurity Analyst Career Path Exam</h3>
+          <p><strong>Recipient:</strong> Shaza Mohamed Mostafa Mahmoud Ahmed</p>
+          <p><strong>Completion date:</strong> 06 December 2026</p>
+          <p>This certificate recognizes successful completion of the Junior Cybersecurity Analyst Career Path Exam.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Let's connect</span>
+        <h2>Contact</h2>
+        <p class="section-intro">For questions or professional opportunities, feel free to get in touch.</p>
+      </div>
+      <div class="contact-card">
+        <div><strong>Email</strong><br><a class="email" href="mailto:zozam.mostafa2@gmail.com">zozam.mostafa2@gmail.com</a></div>
+        <a class="btn primary" href="mailto:zozam.mostafa2@gmail.com">Send an Email</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© 2026 Shaza Mohamed Mostafa Mahmoud Ahmed · Personal Portfolio</div></footer>
+</body>
+</html>
