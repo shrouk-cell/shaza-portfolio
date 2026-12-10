@@ -3,18 +3,23 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Shaza Mohamed Mostafa | Portfolio</title>
 
 <style>
 * {
-  box-sizing: border-box;
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   font-family: Arial, sans-serif;
-  background: #f3f6fc;
+  background: #f5f7fc;
   color: #172442;
   line-height: 1.7;
 }
@@ -24,6 +29,10 @@ header {
   color: white;
   padding: 20px;
   text-align: center;
+}
+
+header h2 {
+  color: white;
 }
 
 nav {
@@ -37,36 +46,39 @@ nav a {
 }
 
 .hero {
-  padding: 55px 20px;
+  padding: 65px 20px;
   text-align: center;
-  background: #e6edff;
+  background: linear-gradient(135deg, #e5edff, #f7f9ff);
 }
 
 .hero img {
-  width: 220px;
-  height: 260px;
+  display: block;
+  width: 230px;
+  height: 280px;
   object-fit: cover;
   border-radius: 20px;
   border: 5px solid white;
-  margin-bottom: 20px;
+  margin: 0 auto 22px;
+  box-shadow: 0 10px 30px #101c3a22;
 }
 
 h1 {
   color: #14264d;
-  font-size: 32px;
+  font-size: 34px;
 }
 
 .hero p {
   color: #45618e;
-  margin-top: 10px;
+  margin-top: 8px;
 }
 
 section {
-  max-width: 900px;
+  max-width: 950px;
   margin: 35px auto;
-  padding: 30px;
+  padding: 35px;
   background: white;
-  border-radius: 16px;
+  border-radius: 18px;
+  box-shadow: 0 5px 25px #101c3a0c;
 }
 
 h2 {
@@ -74,36 +86,66 @@ h2 {
   margin-bottom: 18px;
 }
 
+p {
+  margin-bottom: 10px;
+}
+
+.certificate {
+  background: #101c3a;
+  color: white;
+}
+
+.certificate h2 {
+  color: white;
+}
+
+.certificate h3 {
+  color: #a9c5ff;
+  margin: 12px 0;
+}
+
 .certificate img {
   display: block;
   width: 100%;
   height: auto;
-  border-radius: 10px;
-  border: 1px solid #ddd;
-  margin: 20px auto;
+  border-radius: 12px;
+  border: 4px solid white;
+  margin: 25px auto;
+  background: white;
 }
 
 .email {
   color: #2459c5;
   font-weight: bold;
+  overflow-wrap: anywhere;
 }
 
 footer {
   background: #101c3a;
   color: white;
   text-align: center;
-  padding: 20px;
+  padding: 25px;
   margin-top: 40px;
 }
 
-@media(max-width:600px) {
+@media(max-width: 600px) {
   section {
     margin: 20px 12px;
-    padding: 20px;
+    padding: 22px;
   }
 
   h1 {
-    font-size: 25px;
+    font-size: 26px;
+  }
+
+  nav a {
+    margin: 0 5px;
+    font-size: 13px;
+  }
+
+  .hero img {
+    width: 200px;
+    height: 250px;
   }
 }
 </style>
@@ -112,7 +154,8 @@ footer {
 <body>
 
 <header>
-  <h2 style="color:white">SHAZA PORTFOLIO</h2>
+  <h2>SHAZA PORTFOLIO</h2>
+
   <nav>
     <a href="#about">About</a>
     <a href="#education">Education</a>
@@ -121,56 +164,114 @@ footer {
   </nav>
 </header>
 
+<!-- HOME -->
 <div class="hero">
-  <img src="./shaza-portrait.jpeg"
-       alt="Shaza Mohamed Mostafa">
+
+  <img
+    src="https://raw.githubusercontent.com/shrouk-cell/shaza-portfolio/main/shaza-portrait.jpeg"
+    alt="Shaza Mohamed Mostafa"
+  >
 
   <h1>Shaza Mohamed Mostafa</h1>
+
   <p>Computer Science Student | Cybersecurity</p>
+
 </div>
 
+<!-- ABOUT -->
 <section id="about">
+
   <h2>About Me</h2>
+
   <p>
     My name is Shaza Mohamed Mostafa.
     I am a Computer Science student at
     Innovation University.
     I am interested in cybersecurity
-    and developing my technical knowledge
-    and digital security skills.
+    and continuously developing my
+    technical knowledge and digital
+    security skills.
   </p>
+
 </section>
 
+<!-- EDUCATION -->
 <section id="education">
+
   <h2>Education</h2>
-  <p><strong>University:</strong> Innovation University</p>
-  <p><strong>Faculty:</strong> Computers & Information Technology</p>
-  <p><strong>Department:</strong> Computer Science</p>
+
+  <p>
+    <strong>University:</strong>
+    Innovation University
+  </p>
+
+  <p>
+    <strong>Faculty:</strong>
+    Computers & Information Technology
+  </p>
+
+  <p>
+    <strong>Department:</strong>
+    Computer Science
+  </p>
+
 </section>
 
+<!-- SKILLS AND INTERESTS -->
+<section id="skills">
+
+  <h2>Areas of Interest</h2>
+
+  <p>• Cybersecurity</p>
+  <p>• Digital Security</p>
+  <p>• Computer Science</p>
+  <p>• Continuous Learning</p>
+  <p>• Technology</p>
+
+</section>
+
+<!-- CERTIFICATE -->
 <section id="certificate" class="certificate">
+
   <h2>My Certificate</h2>
 
-  <h3>Junior Cybersecurity Analyst Career Path Exam</h3>
+  <h3>
+    Junior Cybersecurity Analyst Career Path Exam
+  </h3>
+
   <p>Cisco Networking Academy</p>
+
   <p>Completion Date: 06 December 2026</p>
 
-  <img src="./cisco-certificate.jpeg"
-       alt="Cisco Cybersecurity Certificate">
+  <img
+    src="https://raw.githubusercontent.com/shrouk-cell/shaza-portfolio/main/cisco-certificate.jpeg"
+    alt="Cisco Cybersecurity Certificate"
+  >
+
 </section>
 
+<!-- CONTACT -->
 <section id="contact">
+
   <h2>Contact Me</h2>
+
   <p>Email:</p>
-  <a class="email"
-     href="mailto:zozam.mostafa2@gmail.com">
-     zozam.mostafa2@gmail.com
+
+  <a
+    class="email"
+    href="mailto:zozam.mostafa2@gmail.com"
+  >
+    zozam.mostafa2@gmail.com
   </a>
+
 </section>
 
 <footer>
+
   <p>© 2026 Shaza Mohamed Mostafa</p>
+
   <p>Personal Portfolio</p>
+
 </footer>
 
 </body>
